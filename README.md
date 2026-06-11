@@ -1,0 +1,2 @@
+# SUMO-Based-Single-Lane-One-Dimensional-Traffic-Flow-Simulation-Platform
+The One-Dimensional Traffic Flow Simulation Platform provides a controlled environment for investigating traffic flow dynamics and disturbance propagation. By integrating multiple car-following models, it enables the analysis of traffic waves, response boundaries, and influence transmission, forming the basis for subsequent influence-field studies.
